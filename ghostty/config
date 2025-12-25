@@ -1,0 +1,13 @@
+# claudestack Ghostty config
+# Optimized for AI streaming workloads
+
+# VSYNC - experiment with this if blit hell persists
+# true = sync to monitor, may queue frames
+# false = drop frames instead of queuing
+window-vsync = true
+
+# SCROLLBACK - large buffer for AI output
+scrollback-limit = 100000
+
+# CURSOR - block style, less visual noise
+cursor-style = block
